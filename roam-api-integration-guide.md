@@ -717,7 +717,7 @@ All API errors return a standardized `code`, `message`, and `description`, e.g.:
 | ERR005 | Booking already exists | The booking Quote Reference listed as a parameter in the request needs to be unique and is already related to another booking in Roam. |
 | ERR006 | TXN currency update with confirmed booking | The TXN currency cannot be changed as booking has been confirmed. |
 | ERR007 | Travel start date in the past | The travel start date cannot be in the past when ticking proceeding. |
-| ERR008 | Travel end date before travel start date | The travel end date must be later than travel start date when ticking proceeding. |
+| ERR008 | Travel end date before travel start date | The travel end date cannot be before the travel start date when ticking proceeding. |
 | ERR009 | Client name incomplete | At least client first or last name must be completed when ticking proceeding. |
 | ERR010 | Passengers incomplete | At least one passenger must be added to the booking. |
 | ERR011 | Itinerary link format | The itinerary link is not a valid URL. |
