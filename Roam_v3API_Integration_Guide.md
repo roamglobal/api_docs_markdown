@@ -1132,6 +1132,8 @@ For example:
 | ERR026 | Charge completed | The charge cannot be edited as it has been completed. |
 | ERR027 | Charge type not available | The charge type is not available to this account. |
 | ERR028 | API key not authorised for account | The API key provided in the request header does not belong to the integration partner linked to this account in Roam. |
+| ERR029 | Account not active | The account id listed as a parameter in the request is not active. |
+| ERR030 | Hero image link format | The hero image link is not a valid URL. |
 
 ---
 
